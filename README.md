@@ -1,7 +1,7 @@
 # Fine-tuning GR00T N1.7-3B on a ROBOTIS AI Worker
 
 Documentation and tooling from fine-tuning NVIDIA's GR00T N1.7-3B for a bimanual
-bolt-insertion-and-screwing task on the ROBOTIS AI Worker (FFW-SG2), using Isaac-GR00T.
+screw-insertion-and-screwdriving task on the ROBOTIS AI Worker (FFW-SG2), using Isaac-GR00T.
 
 Everything here is written from **values read out of the produced checkpoints**, not from the
 commands we believed we ran. That distinction mattered: several settings we thought we had set
